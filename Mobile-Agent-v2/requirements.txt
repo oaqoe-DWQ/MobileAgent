@@ -1,9 +1,9 @@
 torch
 torchvision
 transformers
-modelscope==1.15.0
+modelscope==1.27.0
 TensorFlow==2.9.1
-keras==2.9.0
+keras==3.13.2
 git+https://github.com/openai/CLIP.git
 opencv-python
 matplotlib
